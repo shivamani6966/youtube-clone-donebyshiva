@@ -1,0 +1,200 @@
+const VIDEOS = [
+ {
+  "id": "lDVQojLPI4Y",
+  "thumb": "thumbnail/image 08.jpg",
+  "pic": "channel-pictures/image 01.jpg",
+  "time": "1:16",
+  "title": "RRR Motion Poster - Telugu | NTR, Ram Charan, Ajay Devgn, Alia Bhatt, Olivia Morris | SS Rajamouli",
+  "channel": "DVV Entertainment",
+  "views": "17M",
+  "age": "5 years ago",
+  "kind": "Teasers"
+ },
+ {
+  "id": "2y_DH5gIrCU",
+  "thumb": "thumbnail/image 02.jpg",
+  "pic": "channel-pictures/image 02.jpg",
+  "time": "1:05",
+  "title": "Peddi First Shot Glimpse (Telugu) | Ram Charan | Janhvi Kapoor | A R Rahman | Buchi Babu Sana",
+  "channel": "Vriddhi Cinemas",
+  "views": "41M",
+  "age": "2 months ago",
+  "kind": "Teasers"
+ },
+ {
+  "id": "EptnMYijPjc",
+  "thumb": "thumbnail/image 09.jpg",
+  "pic": "channel-pictures/image 03.jpg",
+  "time": "0:27",
+  "title": "#COOLIE - 100 Days to Go | Superstar Rajinikanth | Sun Pictures | Lokesh | Anirudh",
+  "channel": "Sun TV",
+  "views": "9.1M",
+  "age": "1 month ago",
+  "kind": "Teasers"
+ },
+ {
+  "id": "y1TsOIB96e8",
+  "thumb": "thumbnail/image 17.jpg",
+  "pic": "channel-pictures/image 04.jpg",
+  "time": "",
+  "title": "THE ONE - RETRO | Suriya | Karthik Subbaraj | Santhosh Narayanan | Sid Sriram | SVDP | Vivek",
+  "channel": "T-Series Tamil",
+  "views": "19M",
+  "age": "2 months ago",
+  "kind": "Songs"
+ },
+ {
+  "id": "q763OBiwDKg",
+  "thumb": "thumbnail/image 05.jpg",
+  "pic": "channel-pictures/image 05.jpg",
+  "time": "",
+  "title": "Veera Dheera - Audio | Kalki 2898 AD | Prabhas | Amitabh | Deepika | Kamal | Santhosh Narayanan",
+  "channel": "Saregama Telugu",
+  "views": "8.9M",
+  "age": "11 months ago",
+  "kind": "Songs"
+ },
+ {
+  "id": "MKUDHKf_pkg",
+  "thumb": "thumbnail/image 06.jpg",
+  "pic": "channel-pictures/image 06.jpg",
+  "time": "",
+  "title": "The First Roar - Jana Nayagan | Thalapathy Vijay | H Vinoth | Anirudh | Pooja Hegde | KVN",
+  "channel": "KVN PRODUCTIONS",
+  "views": "19M",
+  "age": "21 hours ago",
+  "kind": "Teasers"
+ },
+ {
+  "id": "WR8PyAhn6tQ",
+  "thumb": "thumbnail/image 07.jpg",
+  "pic": "channel-pictures/image 07.jpg",
+  "time": "",
+  "title": "Vidaamuyarchi - Pathikichu Lyric | Ajith Kumar | Trisha | Magizh Thirumeni | Anirudh | Subaskaran",
+  "channel": "Sony Music South",
+  "views": "25M",
+  "age": "5 months ago",
+  "kind": "Songs"
+ },
+ {
+  "id": "BPOSUtVEh18",
+  "thumb": "thumbnail/image 10.jpg",
+  "pic": "channel-pictures/image 08.jpg",
+  "time": "",
+  "title": "Bandhamele - Video| Jailer | Superstar Rajinikanth | Sun Pictures | Anirudh | Nelson| PVNS Rohit",
+  "channel": "Gemini TV",
+  "views": "783K",
+  "age": "1 year ago",
+  "kind": "Songs"
+ },
+ {
+  "id": "4KabdGAWJD0",
+  "thumb": "thumbnail/image 11.jpg",
+  "pic": "channel-pictures/image 09.jpg",
+  "time": "",
+  "title": "Full Video: Devara Thandavam | NTR, Saif Ali Khan, Koratala Siva | Anirudh | In cinemas now",
+  "channel": "T-Series Telugu",
+  "views": "28M",
+  "age": "7 months ago",
+  "kind": "Songs"
+ },
+ {
+  "id": "bAg0BJXxX6U",
+  "thumb": "thumbnail/image 03.jpg",
+  "pic": "channel-pictures/image 10.jpg",
+  "time": "",
+  "title": "Vinaraa (Telugu) Salaar |Prabhas | Prithviraj | Prashanth Neel | Ravi Basrur | Hombale Films",
+  "channel": "Hombale Films",
+  "views": "8.6M",
+  "age": "1 year ago",
+  "kind": "Songs"
+ },
+ {
+  "id": "XtiE6OnDukY",
+  "thumb": "thumbnail/image 04.jpg",
+  "pic": "channel-pictures/image 11.jpg",
+  "time": "",
+  "title": "Baahubali OST - Volume 03 - WKKB (End Titles BGM) | MM Keeravaani",
+  "channel": "T-Series Telugu",
+  "views": "3M",
+  "age": "7 years ago",
+  "kind": "Songs"
+ },
+ {
+  "id": "NkZFnpDhdCk",
+  "thumb": "thumbnail/image 12.jpg",
+  "pic": "channel-pictures/image 12.jpg",
+  "time": "",
+  "title": "The Paradise Glimpse : RAW STATEMENT - Telugu | Nani | Srikanth Odela | Anirudh | SLV Cinemas",
+  "channel": "SLV Cinemas",
+  "views": "23M",
+  "age": "3 months ago",
+  "kind": "Teasers"
+ },
+ {
+  "id": "q6e_b0NERCA",
+  "thumb": "thumbnail/image 13.jpg",
+  "pic": "channel-pictures/image 13.jpg",
+  "time": "",
+  "title": "Leo - Ordinary Person Video | Thalapathy Vijay | Anirudh Ravichander",
+  "channel": "SonyMusicSouthVEVO",
+  "views": "40M",
+  "age": "1 year ago",
+  "kind": "Songs"
+ },
+ {
+  "id": "H7rJ2EIyZYU",
+  "thumb": "thumbnail/image 14.jpg",
+  "pic": "channel-pictures/image 14.jpg",
+  "time": "",
+  "title": "Anjanadri Theme Song | HanuMan (Telugu) | Prasanth Varma | Sai Charan, GowraHari, Siva Shakthi Datta",
+  "channel": "Tips Telugu",
+  "views": "46M",
+  "age": "1 year ago",
+  "kind": "Songs"
+ },
+ {
+  "id": "anFCE912G8Q",
+  "thumb": "thumbnail/image 15.jpg",
+  "pic": "channel-pictures/image 15.jpg",
+  "time": "",
+  "title": "Oka Praanam Full Video Song | Baahubali 2 | Prabhas, Anushka Shetty, Rana, Tamannaah, SS Rajamouli",
+  "channel": "T-Series Telugu",
+  "views": "15M",
+  "age": "8 years ago",
+  "kind": "Songs"
+ },
+ {
+  "id": "0QZqJIUBsAo",
+  "thumb": "thumbnail/image 16.jpg",
+  "pic": "channel-pictures/image 16.jpg",
+  "time": "",
+  "title": "HIT 3 Teaser: Sarkaar's Laathi (HDR) | Nani | Sailesh Kolanu | Srinidhi Shetty | in Cinemas May 1st",
+  "channel": "Saregama Telugu",
+  "views": "1.3M",
+  "age": "3 months ago",
+  "kind": "Teasers"
+ },
+ {
+  "id": "g3JUbgOHgdw",
+  "thumb": "thumbnail/image 01.jpg",
+  "pic": "channel-pictures/image 17.jpg",
+  "time": "",
+  "title": "Pushpa 2 The Rule Trailer (Telugu) | Allu Arjun | Sukumar | Rashmika Mandanna | Fahadh Faasil | DSP",
+  "channel": "Mythri Movie Makers",
+  "views": "68M",
+  "age": "7 months ago",
+  "kind": "Trailers"
+ },
+ {
+  "id": "V0ARlFc_ndE",
+  "thumb": "thumbnail/image 18.jpg",
+  "pic": "channel-pictures/image 18.jpg",
+  "time": "",
+  "title": "Daaku Maharaaj Release Trailer | NBK, Pragya, Shraddha, BobbyDeol, Urvashi R | Thaman | Bobby Kolli",
+  "channel": "Sithara Entertainments",
+  "views": "4.7M",
+  "age": "5 months ago",
+  "kind": "Trailers"
+ }
+];
